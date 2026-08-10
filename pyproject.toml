@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-minimaxh3-inpaint"
+version = "1.0.0"
+description = "A ComfyUI node that seeds MiniMax H3's audio-video NestedTensor latent from a plate video plus a mask, so the sampler inpaints only the masked region (object/character insertion & swap) while preserving the rest of the plate."
+authors = [{ name = "nuvulabs" }]
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/nuvulabs/ComfyUI-MiniMaxH3-Inpaint"
+
+[tool.comfy]
+PublisherId = "nuvulabs"
+DisplayName = "ComfyUI-MiniMaxH3-Inpaint"
+Icon = ""
